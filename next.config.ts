@@ -4,6 +4,9 @@ const nextConfig: NextConfig = {
   /* config options here */
   reactCompiler: true,
   reactStrictMode: true,
+  images: {
+    domains: ["images.unsplash.com", "picsum.photos"],
+  },
 };
 
 export default nextConfig;
