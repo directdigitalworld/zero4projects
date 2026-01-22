@@ -28,7 +28,7 @@ function TopNav() {
 
   return (
     <nav className="z-50 flex flex-col w-full">
-      <div className="flex bg-primary py-5">
+      <div className="flex bg-card py-5">
         <div className="flex justify-between items-center space-x-10 mx-auto px-4 container">
           <div className="flex items-center space-x-7">
             <button
@@ -37,25 +37,25 @@ function TopNav() {
             >
               <hr
                 className={cn(
-                  "bg-white border-2 border-white rounded-full duration-300",
+                  "bg-foreground border-2 border-foreground rounded-full duration-300",
                   showMobileMenu && "rotate-45 translate-y-3",
                 )}
               />
               <hr
                 className={cn(
-                  "bg-white border-2 border-white rounded-full duration-300",
+                  "bg-foreground border-2 border-foreground rounded-full duration-300",
                   showMobileMenu && "opacity-0",
                 )}
               />
               <hr
                 className={cn(
-                  "bg-white border-2 border-white rounded-full duration-300",
+                  "bg-foreground border-2 border-foreground rounded-full duration-300",
                   showMobileMenu && "-rotate-45 -translate-y-3",
                 )}
               />
             </button>
             <Image
-              src={"/logo/logo_light.svg"}
+              src={"/logo/logo.svg"}
               alt="image"
               width={0}
               height={0}
@@ -64,7 +64,7 @@ function TopNav() {
             />
           </div>
           <div className="hidden md:flex flex-1 max-w-2xl">
-            <div className="flex bg-card rounded-lg w-full overflow-hidden">
+            <div className="flex bg-card border border-gray-300 rounded-lg w-full overflow-hidden">
               <input
                 type="text"
                 placeholder="Search..."
@@ -110,14 +110,14 @@ function TopNav() {
           </div>
           <Link
             href="/cart"
-            className="relative flex items-center space-x-2 text-white"
+            className="relative flex items-center space-x-2"
             id="cart-icon"
           >
-            <span className="-top-2 -left-2 absolute flex justify-center items-center bg-background rounded-full w-4 h-4 text-primary text-xs">
+            <span className="-top-2 -left-2 absolute flex justify-center items-center bg-primary rounded-full w-4 h-4 text-primary-foreground text-xs">
               {cart.length}
             </span>
-            <HiOutlineShoppingCart size={30} />
-            <span className="font-semibold">Cart</span>
+            <HiOutlineShoppingCart size={24} />
+            <span className="font-semibold text-lg">Cart</span>
           </Link>
         </div>
       </div>
