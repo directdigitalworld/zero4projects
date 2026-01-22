@@ -121,7 +121,7 @@ function CategoriesScroll(props: Props) {
                 <Link
                   key={index}
                   href={category.href}
-                  className="group flex flex-col items-center space-y-2 w-60 shrink-0"
+                  className="group flex flex-col items-center space-y-2 w-40 md:w-60 shrink-0"
                 >
                   <div className="bg-gray-200 rounded-full w-full aspect-square overflow-hidden transition-transform duration-200">
                     <img

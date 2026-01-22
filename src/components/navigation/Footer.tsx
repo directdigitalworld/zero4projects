@@ -115,7 +115,7 @@ const Footer = () => {
                 </a>
               </p>
               <p>
-                <span className="font-semibold">Tel.</span> 01626 817899
+                <span className="font-semibold">Tel.</span> +263 00 000 0000
                 (Mon-Fri 9am to 5pm)
               </p>
             </div>
@@ -245,8 +245,8 @@ const Footer = () => {
         {/* Bottom Company Info */}
         <div className="space-y-1 mt-8 pt-6 border-gray-300 border-t text-gray-600 text-xs text-center">
           <p>
-            We Supply Group Ltd. 1 Brunel Road, Brunel Industrial Estate, Newton
-            Abbot, TQ12 4PB | Company Reg. 14536376 | VAT No. 430856791 | E&OE
+            Zero4 Project, Unit 2, 6-8 High Street, Harare, Zimbabwe Abbot, TQ12
+            4PB | Company Reg. 14536376 | VAT No. 430856791 | E&OE
           </p>
         </div>
       </div>

@@ -24,7 +24,7 @@ export default function App({ Component, pageProps }: AppProps) {
   }, []);
 
   return (
-    <main className="w-full">
+    <main className="w-full text-xs md:text-sm">
       <Head>
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <link rel="icon" href="/logo/logo.svg" />
